@@ -1,0 +1,2 @@
+# Hand-gesture-recognition
+Real-time hand gesture recognition using MediaPipe and OpenCV
