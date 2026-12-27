@@ -47,6 +47,4 @@ python gesture_control.py   # run live (c toggles control, q quits)
 ## Future work
 - Two-hand gestures, dynamic gestures (swipes), more users in the dataset
 
-## Acknowledgements
-- [MediaPipe](https://github.com/google-ai-edge/mediapipe)
-- Inspired by [kinivi/hand-gesture-recognition-mediapipe](https://github.com/kinivi/hand-gesture-recognition-mediapipe)
+
